@@ -1,6 +1,6 @@
 # Blue Recipe Explorer
 
-Name: Student 2024991152  
+Name: Dhimal Dhiraj  
 Student ID: 2024991152
 
 Blue Recipe Explorer is a Flutter app for browsing meal categories and recipes, searching TheMealDB, saving favorites, and viewing a random meal.
