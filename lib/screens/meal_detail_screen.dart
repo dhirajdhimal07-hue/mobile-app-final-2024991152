@@ -94,9 +94,9 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
             return ErrorView(
               message: 'Could not load recipe details.',
               onRetry: () {
-                setState(
-                  () => _detailFuture = _api.fetchMealDetail(widget.meal.id),
-                );
+                setState(() {
+                  _detailFuture = _api.fetchMealDetail(widget.meal.id);
+                });
               },
             );
           }

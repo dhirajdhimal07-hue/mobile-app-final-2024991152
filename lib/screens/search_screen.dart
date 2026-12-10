@@ -23,7 +23,9 @@ class _SearchScreenState extends State<SearchScreen> {
       setState(() => _future = null);
       return;
     }
-    setState(() => _future = _api.searchMeals(query));
+    setState(() {
+      _future = _api.searchMeals(query);
+    });
   }
 
   @override

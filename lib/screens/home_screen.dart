@@ -25,7 +25,9 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   void _load() {
-    setState(() => _future = _api.fetchCategories());
+    setState(() {
+      _future = _api.fetchCategories();
+    });
   }
 
   void _showAbout() {

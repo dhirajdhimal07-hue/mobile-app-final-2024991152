@@ -25,9 +25,9 @@ class _MealListScreenState extends State<MealListScreen> {
   }
 
   void _load() {
-    setState(
-      () => _future = _api.fetchMealsByCategory(widget.categoryName),
-    );
+    setState(() {
+      _future = _api.fetchMealsByCategory(widget.categoryName);
+    });
   }
 
   @override

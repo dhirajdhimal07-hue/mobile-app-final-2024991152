@@ -29,7 +29,7 @@ class RecipeExplorerApp extends StatelessWidget {
           foregroundColor: Colors.white,
           centerTitle: true,
         ),
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           color: Colors.white,
           elevation: 2,
           shape: RoundedRectangleBorder(
@@ -37,7 +37,7 @@ class RecipeExplorerApp extends StatelessWidget {
           ),
         ),
         navigationBarTheme: NavigationBarThemeData(
-          indicatorColor: darkBlue.withOpacity(0.15),
+          indicatorColor: darkBlue.withValues(alpha: 0.15),
           iconTheme: WidgetStateProperty.resolveWith(
             (states) => IconThemeData(
               color: states.contains(WidgetState.selected)
